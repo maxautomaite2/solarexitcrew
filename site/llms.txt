@@ -1,0 +1,23 @@
+# Solar Exit Crew
+
+> Independent, plain-language guides for US homeowners who want out of a residential solar contract: cancelling a new contract during the cooling-off period, how lease, loan and PPA exits differ, solar sales red flags, and what happens if you stop paying a solar loan. Solar Exit Crew is a consumer information and referral service, not a law firm.
+
+## Core guides
+- [How to get out of a solar contract](https://www.solarexitcrew.com/how-to-get-out-of-a-solar-contract): Every legitimate way out of a solar contract compared: cooling-off cancellation, loan rescission, buyouts, transfers, payoffs and misrepresentation claims.
+- [Cancellation periods by state](https://www.solarexitcrew.com/solar-contract-cancellation-period): How long you have to cancel a new solar contract, state by state, how business days are counted, and a sample cancellation letter you can send today.
+- [Lease vs loan vs PPA](https://www.solarexitcrew.com/solar-lease-vs-loan-vs-ppa): Lease, loan or PPA? Who owns the panels, who gets the tax credit and what each one means if you want out or need to sell your home. Plain-language guide.
+- [Solar sales red flags](https://www.solarexitcrew.com/solar-scams-and-misrepresentation): Common misleading solar sales pitches, how to document what you were told, how to vet a solar exit company and where to report a problem with a contract.
+- [If you stop paying a solar loan](https://www.solarexitcrew.com/stop-paying-solar-loan): What can happen if you stop paying a solar loan, lease or PPA: late fees, collections, credit reporting, liens, equipment removal and safer options first.
+- [FAQ](https://www.solarexitcrew.com/faq): Answers to common questions about cancelling a solar contract, leases and PPAs, solar loans, tax credits, liens and getting a free solar contract review.
+- [Free solar review](https://www.solarexitcrew.com/free-solar-review): Answer three quick questions to see if you may qualify for a free, no-obligation review of your solar lease, loan or PPA by an independent solar exit company.
+- [Articles](https://www.solarexitcrew.com/blog): Every Solar Exit Crew guide in one place: cancelling a new solar contract, lease vs loan vs PPA, sales red flags, solar loan payments and more.
+- [About](https://www.solarexitcrew.com/about): Who we are, how we research our guides, and exactly how Solar Exit Crew is paid when you request a free solar contract review from our partner.
+
+## Key facts
+- FTC Cooling-Off Rule (16 CFR Part 429): sales of $25 or more made at the buyer's home can be cancelled until midnight of the third business day; Saturdays count, Sundays and federal holidays do not.
+- Several states give more time for solar: Texas 5 business days (Occupations Code 1806.156), Rhode Island 7 days (R.I. Gen. Laws 5-93-11). California gives buyers 65 and older 5 business days on home improvement contracts.
+- Loans secured by a principal dwelling generally carry a 3 business day right of rescission under Regulation Z (12 CFR 1026.23), extended up to 3 years if required notices or disclosures were not delivered.
+- The federal residential clean energy credit (26 U.S.C. 25D) does not apply to expenditures made after December 31, 2025; an expenditure is made when installation is completed.
+- With a solar lease or PPA, the company that owns the system claims the tax credits, not the homeowner.
+- Solar lenders commonly record UCC fixture filings that can complicate a home sale or refinance (CFPB, 2024).
+- Stopping payments does not cancel a solar contract and can lead to collections and negative credit reporting for up to 7 years (15 U.S.C. 1681c).
