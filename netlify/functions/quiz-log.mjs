@@ -1,8 +1,8 @@
-// Logs one quiz completion to Airtable (table "Solar Quiz Completions" in the "Timeshare Exit Path - Quiz Log" base).
+// Logs one quiz completion to Airtable (base "Solar Exit Crew - Quiz Log", table "Quiz Completions").
 // The Airtable token lives only in the Netlify environment variable AIRTABLE_TOKEN
-// (the same personal access token the Timeshare Exit Path site uses for this base). No contact details are sent.
-const BASE = "appLuI4J6yE02fMGm";
-const TABLE = "tblioQQlESosFAZTW";
+// (a personal access token with data.records:write on this base). No contact details are sent.
+const BASE = "appJ17uGrT4Y93SgH";
+const TABLE = "tblSUa0TaDUBsw9gZ";
 
 const SIGNED = { "2w": "In the last 2 weeks", "1y": "Less than a year ago", "1-5y": "1 to 5 years ago", "5y+": "More than 5 years ago" };
 const TYPE = { lease: "Lease", loan: "Loan", ppa: "PPA", unsure: "Not sure" };
