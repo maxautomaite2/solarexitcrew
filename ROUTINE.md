@@ -33,7 +33,7 @@ Cadence (New York time): two articles a week. Draft Tuesday and Friday at 1:00am
      Alternate between problem pages and state pages (1, 2, 1, 2...) until list 1 is done, then state pages and situations.
    - **Overlaps to merge, never separate pages:** "can I cancel my solar contract" / "solar 3 day right to cancel" / "solar cooling off period" belong to the cancellation-period guide; "solar scams" / "solar sales fraud" / "report a solar company" belong to the red flags guide; "stop paying solar panels" / "solar loan default" / "repossess solar panels" belong to the stop-paying guide; lease buyout and PPA early termination belong to the lease vs loan vs PPA guide unless Ahrefs shows a clearly separate demand. If the best keyword is one of these, flag it as a refresh candidate instead of writing a new page.
    - Run `serp-overview` on the chosen keyword. From the top 10 and the "People also ask" questions, list the subtopics most pages cover, and make sure the article covers them in our own words.
-   - **AEO picks (every other week).** On odd ISO weeks (`date +%V` is odd), pick from `docs/aeo-prompts.md` instead: take the uncovered prompt whose search form scores best (KD 30 or under, traffic potential 300 or more, informational intent). A prompt is covered when a live article's H1 or `keyword` answers that exact question. The H1 is the question itself in clean form, the `keyword` is its search form from Ahrefs, and the first sentence of the short answer answers it outright. Mention the prompt in the Slack message (`*AEO prompt:*` line). If none qualifies, fall back to the normal rules and say so in the flags.
+   - **AEO picks (every other week).** On odd ISO weeks (`date +%V` is odd), pick from `docs/aeo-prompts.md` instead: take the uncovered prompt whose search form scores best (KD 30 or under, traffic potential 300 or more, informational intent). A prompt is covered when a live article's H1 or `keyword` answers that exact question. The H1 is the question itself in clean form, the `keyword` is its search form from Ahrefs, and the first sentence of the short answer answers it outright. Mention the prompt in the Slack message (`**AEO prompt:**` line). If none qualifies, fall back to the normal rules and say so in the flags.
 3. **Verify every legal or tax fact from a primary source** (eCFR, Federal Register, FTC, CFPB, IRS, Congress.gov or law.cornell.edu for federal law, the state legislature's own statute site, the state attorney general or licensing agency). Never state a law, deadline, dollar threshold or tax rule from memory. Put the sources in `sources_html` as `<ol><li><a href="URL" rel="nofollow noopener" target="_blank">Title</a></li>...</ol>`. If a fact cannot be verified, leave it out.
 4. **Write** `src/articles/<slug>.json` with these fields: `slug`, `status` (`live`), `date` (today), `keyword`, optional `state`, `crumb`, `title` (60 characters or fewer), `desc` (120 to 155 characters), `eyebrow` (e.g. "Guide · Problem" or "State guide · Texas"), `h1`, `lede`, `minutes`, `card` {`tag`, `title`, `blurb`}, `answer_html`, `toc` (list of [id, label], last one ["faq", "FAQ"]), `body_html`, `faq` (list of [question, answer]), `related` (3 items of [slug, label, title]), `sources_html`, `image`, and later `slack`.
    - 1,400 to 2,200 words. Short answer box (2 to 3 sentences, first sentence answers the question), then sections with H2s matching the `toc` ids, then the disclosure paragraph near the end, then `<h2 id="faq">FAQ</h2>\n{{FAQ}}`. 3 to 5 FAQs that answer real questions from the SERP.
@@ -91,33 +91,35 @@ Never guess. Never delete anything except a rejected or published draft branch. 
 
 ## Slack templates (post to C0C9BULBA2W only, never DM anyone, never post lead data or credentials)
 
+The Slack connector reads standard Markdown, not Slack's own format: bold is **double asterisks** (single asterisks or underscores come out in italics). Copy these templates exactly, keeping the double asterisks.
+
 Draft:
 ```
-:sunny: *Solar Exit Crew* new draft ready for review
-*<title>*
+:sunny: **Solar Exit Crew** new draft ready for review
+**<title>**
 Preview: <preview URL>
-*Keyword:* <keyword>, <volume>/mo, KD <kd>, traffic potential <tp>
-*AEO prompt:* <the prompt from docs/aeo-prompts.md this article answers, or "none">
-*Also covers:* <secondary keywords with volume>
-*Top 10 right now:* <one line on what ranks and the gap>
-*What's in it:* <one line>
-*Sources:* <number of primary sources cited>
-*Image:* <"generated with GPT" or "generated with Grok (fallback)" or "none: reason">
-*Flags:* <KD over 30, unverified facts, anything odd, or "none">
-*To publish:* reply `approve` in this thread. To change something, reply with what to change. To kill it, reply `reject: reason`.
+**Keyword:** <keyword>, <volume>/mo, KD <kd>, traffic potential <tp>
+**AEO prompt:** <the prompt from docs/aeo-prompts.md this article answers, or "none">
+**Also covers:** <secondary keywords with volume>
+**Top 10 right now:** <one line on what ranks and the gap>
+**What's in it:** <one line>
+**Sources:** <number of primary sources cited>
+**Image:** <"generated with GPT" or "generated with Grok (fallback)" or "none: reason">
+**Flags:** <KD over 30, unverified facts, anything odd, or "none">
+**To publish:** reply `approve` in this thread. To change something, reply with what to change. To kill it, reply `reject: reason`.
 ```
 
 Live:
 ```
-:white_check_mark: *Solar Exit Crew* new article live
-*<live URL|title>*
+:white_check_mark: **Solar Exit Crew** new article live
+**<live URL|title>**
 Keyword: <keyword>, <volume>/mo, KD <kd>
-Submitted to IndexNow. Request indexing in Search Console if you want it crawled faster.
+Submitted to IndexNow. Google indexing is requested automatically at 2:40pm.
 ```
 
 Drafts waiting / stopped:
 ```
-:warning: *Solar Exit Crew* no new draft today
+:warning: **Solar Exit Crew** no new draft today
 Reason: <one line>
 Needed from the team: <what to do, or "nothing">
 ```
