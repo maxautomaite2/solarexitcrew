@@ -99,5 +99,9 @@
     "og": "images/post-cancel-solar-contract-texas.jpg",
     "alt": "Homeowner seen from behind at a desk, putting a letter into an envelope beside a clipboard, with a brick house with rooftop solar panels outside the window",
     "model": "gpt-image-2"
+  },
+  "slack": {
+    "channel": "C0C9BULBA2W",
+    "ts": "1797919177.809399"
   }
 }
