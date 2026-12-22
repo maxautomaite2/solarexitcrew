@@ -11,7 +11,7 @@ from content import PAGES, FAQ_ALL
 BRAND = {
     "linkedin": "",                                # LinkedIn page URL. Empty = hidden.
     "youtube": "",                                 # YouTube channel URL. Empty = hidden.
-    "offer_url": "https://offer.homeownerpedia.com/6aeb8d1da88357253bc932bd",  # RedTrack campaign "Solar Exit Crew SEO | Stonegate | Solar Cancellation" -> Stonegate solar offer (sub1=page, sub2=answers, sub3=source). Required.
+    "offer_url": "https://rtk.solar-contract-cancellation.com/6aeb8d1da88357253bc932bd",  # RedTrack campaign "Solar Exit Crew SEO | Stonegate | Solar Cancellation" -> Stonegate solar offer (sub1=page, sub2=answers, sub3=source). Required.
     "offer_subparam": "sub1",                      # query param that carries the page slug for per-page tracking ("" = off)
     "name": "Solar Exit Crew",
     "url": "https://www.solarexitcrew.com",       # canonical base, no trailing slash
