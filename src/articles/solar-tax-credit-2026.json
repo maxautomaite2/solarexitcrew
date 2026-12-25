@@ -98,5 +98,9 @@
     "og": "images/post-solar-tax-credit-2026.jpg",
     "alt": "Homeowner seen from behind at a kitchen table, holding a blank calendar and a sheet of paper, with a white house with rooftop solar panels and a low sun outside the window",
     "model": "gpt-image-2"
+  },
+  "slack": {
+    "channel": "C0C9BULBA2W",
+    "ts": "1798178339.707969"
   }
 }
